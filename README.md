@@ -35,9 +35,14 @@ Cross-platform app in production (2,000+ active users), built end-to-end from Fi
 
 ## 🏋️ FitBoxGo: Mobile Showcase
 
-| **Demo: RM & Calculator** | **Demo: Sync & WODs** |
+| **Demo: RM** | **Demo: Calculator** |
 | :---: | :---: |
-| <video src="https://github.com/user-attachments/assets/6f7435a6-8096-4738-837d-d5af384ff12e" width="300"></video> | <video src="https://github.com/user-attachments/assets/3140e1cd-b562-4623-9d22-0a3c9b1bab5c" width="300"></video> |
+| <video src="https://github.com/user-attachments/assets/fdc26b90-eef1-46d1-802d-be40ab2214e6" width="300"></video> | <video src="https://github.com/user-attachments/assets/0e609fdd-2fb1-4731-8659-c7edde3e3007" width="300"></video> | 
+
+| **Demo: Timers** | **Demo: Benchmarks Wods** |
+| :---: | :---: |
+| <video src="https://github.com/user-attachments/assets/ab534e2b-0f51-45c2-aaed-0e874e941a6d" width="300"></video>| <video src="https://github.com/user-attachments/assets/40d2f3ba-3dc1-41ee-9007-6802ae1793b6" width="300"></video> |
+
 
 > **Want to see the technical & architectural details?**  
 > [**Explore the Technical Showcase here**](https://github.com/Javalenciab90/FitBoxGo-Showcase)
