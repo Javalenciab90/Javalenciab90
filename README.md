@@ -35,13 +35,9 @@ Cross-platform app in production (2,000+ active users), built end-to-end from Fi
 
 ## 🏋️ FitBoxGo: Mobile Showcase
 
-| **Demo: RM** | **Demo: Calculator** |
-| :---: | :---: |
-| <video src="https://github.com/user-attachments/assets/fdc26b90-eef1-46d1-802d-be40ab2214e6" width="300"></video> | <video src="https://github.com/user-attachments/assets/0e609fdd-2fb1-4731-8659-c7edde3e3007" width="300"></video> | 
-
-| **Demo: Timers** | **Demo: Benchmarks Wods** |
-| :---: | :---: |
-| <video src="https://github.com/user-attachments/assets/ab534e2b-0f51-45c2-aaed-0e874e941a6d" width="300"></video>| <video src="https://github.com/user-attachments/assets/40d2f3ba-3dc1-41ee-9007-6802ae1793b6" width="300"></video> |
+| Parte 1: RM | Parte 2: Calculator | Parte 3: Timers | Parte 4: Benchmarks Wods |
+| :---: | :---: | :---: | :---: |
+| ![Demo Part 1](https://github.com/user-attachments/assets/fdc26b90-eef1-46d1-802d-be40ab2214e6) | ![Demo Part 2](https://github.com/user-attachments/assets/0e609fdd-2fb1-4731-8659-c7edde3e3007) | ![Demo Part 3](https://github.com/user-attachments/assets/ab534e2b-0f51-45c2-aaed-0e874e941a6d) | ![Demo Part 4](https://github.com/user-attachments/assets/40d2f3ba-3dc1-41ee-9007-6802ae1793b6) |
 
 
 > **Want to see the technical & architectural details?**  
