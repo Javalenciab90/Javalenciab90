@@ -1,11 +1,3 @@
-<div id="top" align="center">
-
-🌐 **Language / Idioma:** [English](#english) · [Español](#español)
-
-</div>
-
----
-
 <div id="english"></div>
 
 # 👋 Hi! I'm Jaime Valencia
@@ -127,35 +119,3 @@ Cross-platform app in production (2,000+ active users), built end-to-end from Fi
 
 ---
 
-<div id="español"></div>
-
-# 👋 ¡Hola! Soy Jaime Valencia
-### **Mobile Software Developer | Android & Compose Multiplatform Specialist**
-
-- 🎓 **Ingeniero Electrónico** con ~6 años de experiencia mobile (~5 años en Android nativo en empresas como Rappi e Instaleap) y entrega *end-to-end* con KMP/CMP.
-- 🚀 **Especialista en Kotlin Multiplatform (KMP/CMP):** Enfocado en maximizar la reutilización de código y la eficiencia entre Android e iOS.
-- 🤝 **Arquitecto de Software:** **Clean Architecture**, reactividad con **Flows** y patrones **MVI** para interfaces escalables y testeables.
-- 🤖 **Flujo asistido por IA:** Uso de ChatGPT, Gemini y Claude para contrastar soluciones, detectar casos borde temprano y acelerar refactorización, documentación y pruebas unitarias, apoyado en guías del proyecto (`styleguide.md`, MVI, dependencias entre módulos y navegación) con auditoría manual.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/javalenciab90)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:javalenciab90@gmail.com)
-
----
-
-## 🔥 Proyecto Destacado: FitBoxGo
-
-### 🏋️ [FitBoxGo: Rendimiento y Precisión](https://github.com/Javalenciab90/FitBoxGo-Showcase)
-Solución multiplataforma en producción (+2.000 usuarios activos), construida de extremo a extremo desde el diseño en Figma hasta el despliegue en tiendas.
-
-- **Architecture:** Implementación de **MVI (Model-View-Intent)** con un `BaseViewModel` genérico y flujo unidireccional predecible.
-- **Reactive State:** `StateFlow` y `SharedFlow` para gestión de estados UI en tiempo real.
-- **Advanced Compose:** Side effects (`LaunchedEffect`, `DisposableEffect`) y gestión de estados con `rememberSaveable`.
-- **Infrastructure:** Arquitectura **multi-modular** para escalabilidad, compilación modular y separación de responsabilidades.
-- **Integration:** Firebase (Auth, Firestore, Cloud Functions) con enfoque desacoplado.
-- **AI-Assisted Workflow:** Contraste multi-modelo (ChatGPT, Gemini, Claude) para casos borde, documentación de referencia (`styleguide.md`, módulos, navegación) y revisión manual de *diffs* y pruebas unitarias.
-
-## 🏋️ FitBoxGo: Mobile Showcase
-
-| **Demo: RM & Calculadora** | **Demo: Sincronización & WODs** |
-| :---: | :---: |
-| <video src="https://github.com/user-attachments/assets/6f7435a6-8096-4738-837d-d5af384ff12e" width="300"></video> | <video src="
